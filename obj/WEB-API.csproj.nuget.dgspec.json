@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\שנה ב\\API\\WEBAPI\\WEB-API\\WEB-API.csproj": {}
+    "E:\\שנה ב\\API\\WEBAPI\\WEB-API.csproj": {}
   },
   "projects": {
-    "E:\\שנה ב\\API\\WEBAPI\\WEB-API\\WEB-API.csproj": {
+    "E:\\שנה ב\\API\\WEBAPI\\WEB-API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\שנה ב\\API\\WEBAPI\\WEB-API\\WEB-API.csproj",
+        "projectUniqueName": "E:\\שנה ב\\API\\WEBAPI\\WEB-API.csproj",
         "projectName": "WEB-API",
-        "projectPath": "E:\\שנה ב\\API\\WEBAPI\\WEB-API\\WEB-API.csproj",
+        "projectPath": "E:\\שנה ב\\API\\WEBAPI\\WEB-API.csproj",
         "packagesPath": "C:\\Users\\Owner\\.nuget\\packages\\",
-        "outputPath": "E:\\שנה ב\\API\\WEBAPI\\WEB-API\\obj\\",
+        "outputPath": "E:\\שנה ב\\API\\WEBAPI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

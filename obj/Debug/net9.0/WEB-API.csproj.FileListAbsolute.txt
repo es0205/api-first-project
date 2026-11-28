@@ -99,3 +99,14 @@ E:\שנה ב\API\WEBAPI\WEB-API\bin\Debug\net9.0\zxcvbn-core.dll
 E:\שנה ב\API\WEBAPI\WEB-API\obj\Debug\net9.0\WEB-API.csproj.Up2Date
 E:\שנה ב\API\WEBAPI\WEB-API\obj\Debug\net9.0\compressed\mtcc0rs9i8-y80pprx73v.gz
 E:\שנה ב\API\WEBAPI\WEB-API\obj\Debug\net9.0\compressed\ho4dc6hdi6-qvgqghu2wv.gz
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\WEB-API.csproj.AssemblyReference.cache
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\WEB-API.GeneratedMSBuildEditorConfig.editorconfig
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\WEB-API.AssemblyInfoInputs.cache
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\WEB-API.AssemblyInfo.cs
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\WEB-API.csproj.CoreCompileInputs.cache
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\WEB-API.MvcApplicationPartsAssemblyInfo.cache
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\WEB-API.sourcelink.json
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\WEB-API.dll
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\refint\WEB-API.dll
+E:\שנה ב\API\WEBAPI\obj\Debug\net9.0\WEB-API.pdb

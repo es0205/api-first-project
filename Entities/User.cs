@@ -1,20 +1,21 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using System;
+using System.Collections.Generic;
+using System.Text.Json.Serialization;
 
-namespace Entities
-{
-    public class User
+namespace Entities {
+
+public partial class User
     {
-        [Required]
-        public string userName { get; set; }
-        [Required]
+        public int Id { get; set; }
 
-        public string firstName { get; set; }
-        [Required]
+        public string? UserName { get; set; }
 
-        public string lastName { get; set; }
-        [Required]
+        public string? FirstName { get; set; }
 
-        public string password { get; set; }
-        public int id { get; set; }
+        public string? LastName { get; set; }
+
+        public string? Password { get; set; }
+        [JsonIgnore]
+        public virtual ICollection<Order> Orders { get; set; } = new List<Order>();
     }
 }

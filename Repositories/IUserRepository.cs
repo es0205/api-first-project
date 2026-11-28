@@ -4,8 +4,8 @@ namespace Repositories
 {
     public interface IUserRepository
     {
-        User AddUser(User user);
-        User GetUser(UserLog logInUser);
-        void UpdateUser(int id, User updateUserDetails);
+        Task AddUser(User user);
+        Task<User> GetUser(UserLog logInUser);
+        Task UpdateUser(int id, User updateUserDetails);
     }
 }

@@ -1,0 +1,38 @@
+﻿using Entities;
+using Repositories;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+namespace Services
+{
+    
+        public class UsersService : IUsersService
+        {
+            IUserRepository _userRepository;
+            public   UsersService(IUserRepository userRepository)
+            {
+                this._userRepository = userRepository;
+            }
+
+
+            public async Task AddUser(User user)
+            {
+                 await _userRepository.AddUser(user);
+            }
+
+            public async Task<User> GetUser(UserLog logInUser)
+            {
+
+                return await _userRepository.GetUser(logInUser);
+            }
+
+            public async Task UpdateUser(int id, User updateUserDetails)
+            {
+                await _userRepository.UpdateUser(id, updateUserDetails);
+            }
+        }
+    }
+
+

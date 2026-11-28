@@ -1,58 +1,40 @@
 ﻿using Entities;
 using System.Text.Json;
-
+using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
 namespace Repositories
 {
     public class UserRepository : IUserRepository
     {
-        public User AddUser(User user)
+        private readonly ManagementDbContext _mdc;
+
+        public UserRepository(ManagementDbContext mdc)
         {
-            string path = "../Repositories/User.txt";
-            int numberOfUsers = System.IO.File.ReadLines(path).Count();
-            user.id = numberOfUsers + 1;
-            string userJson = JsonSerializer.Serialize(user);
-            System.IO.File.AppendAllText(path, userJson + Environment.NewLine);
+            _mdc = mdc;
+        }
+        public async Task AddUser(User user)
+        {
+           await _mdc.Users.AddAsync(user); 
+             await _mdc.SaveChangesAsync();
+        }
+
+        public async Task<User> GetUser(UserLog logInUser)
+        {
+            
+            var user = await _mdc.Users.FirstOrDefaultAsync(u => u.UserName == logInUser.userName && u.Password == logInUser.password);
             return user;
         }
 
-        public User GetUser(UserLog logInUser)
+        public async Task UpdateUser(int id, User updateUserDetails)
         {
-            string path = "../Repositories/User.txt";
-            using (StreamReader reader = System.IO.File.OpenText(path))
+            var user = await _mdc.Users.FirstOrDefaultAsync(u => u.Id == id);
+            if (user != null)
             {
-                string? currentUserInFile;
-                while ((currentUserInFile = reader.ReadLine()) != null)
-                {
-                    User user = JsonSerializer.Deserialize<User>(currentUserInFile);
-                    if (user.userName == logInUser.userName && user.password == logInUser.password)
-                        return user;
-                }
-            }
-            return null;
-        }
-
-        public void UpdateUser(int id, User updateUserDetails)
-        {
-            string path = "../Repositories/User.txt";
-            string textToReplace = string.Empty;
-            using (StreamReader reader =
-            System.IO.File.OpenText(path))
-            {
-                string currentUserInFile;
-                while ((currentUserInFile = reader.ReadLine()) != null)
-                {
-                    User user = JsonSerializer.Deserialize<User>(currentUserInFile);
-                    if (user.id == id)
-                        textToReplace = currentUserInFile;
-                }
-            }
-
-            if (textToReplace != string.Empty)
-            {
-                string text = System.IO.File.ReadAllText(path);
-                text = text.Replace(textToReplace,
-                JsonSerializer.Serialize(updateUserDetails));
-                System.IO.File.WriteAllText(path, text);
+                user.UserName = updateUserDetails.UserName;
+                user.Password = updateUserDetails.Password;
+                user.FirstName = updateUserDetails.FirstName;
+                user.LastName = updateUserDetails.LastName;
+                await _mdc.SaveChangesAsync();
             }
         }
     }
