@@ -1,12 +1,13 @@
 ﻿using Entities;
+using Entities.DTOs;
 
 namespace Repositories
 {
     public interface ICategoriesRepository
     {
-        Task AddCategory(Category category);
-        Task<IEnumerable<Category>> GetAllCategories();
-        Task<Category> GetCategory(int id);
-        Task UpdateCategory(int id, Category updateCategoryDetails);
+        Task AddCategory(CategoriesDto category);
+        Task<IEnumerable<CategoriesDto>> GetAllCategories();
+        Task<CategoriesDto> GetCategory(int id);
+        Task UpdateCategory(int id, CategoriesDto updateCategoryDetails);
     }
 }

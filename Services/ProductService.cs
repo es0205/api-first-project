@@ -1,4 +1,4 @@
-﻿using Entities;
+﻿using Entities.DTOs;
 using Repositories;
 using System;
 using System.Collections.Generic;
@@ -17,22 +17,22 @@ namespace Services
             _productRepository = productRepository;
         }
 
-        public Task AddProduct(Product product)
+        public Task AddProduct(ProductsDto product)
         {
             return _productRepository.AddProduct(product);
         }
 
-        public Task<Product> GetProduct(int id)
+        public Task<ProductsDto> GetProduct(int id)
         {
             return _productRepository.GetProduct(id);
         }
 
-        public Task<List<Product>> GetAllProducts(int position, int skip, string? desc, int?[] categoryIds, int minPrice, int maxPrice)
+        public Task<List<ProductsDto>> GetAllProducts(int position, int skip, string? desc, int?[] categoryIds, int minPrice, int maxPrice)
         {
             return _productRepository.GetAllProducts(position, skip, desc, categoryIds,minPrice,maxPrice);
         }
 
-        public Task UpdateProduct(int id, Product updateProductDetails)
+        public Task UpdateProduct(int id, ProductsDto updateProductDetails)
         {
             return _productRepository.UpdateProduct(id, updateProductDetails);
         }

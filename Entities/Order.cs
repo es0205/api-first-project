@@ -14,9 +14,7 @@ namespace Entities
         public decimal? TotalSum { get; set; }
 
         public DateOnly? Date { get; set; }
-        [JsonIgnore]
         public virtual ICollection<OrderItem> OrderItems { get; set; } = new List<OrderItem>();
-        [JsonIgnore]
         public virtual User? User { get; set; }
     }
 }

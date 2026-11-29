@@ -22,6 +22,7 @@ builder.Services.AddDbContext<ManagementDbContext>(options =>
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Host.UseNLog();
+builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
 var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {

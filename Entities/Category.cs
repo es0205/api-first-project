@@ -10,7 +10,6 @@ namespace Entities
         public int Id { get; set; }
 
         public string? CategoryName { get; set; }
-        [JsonIgnore]
         public virtual ICollection<Product> Products { get; set; } = new List<Product>();
     }
 }

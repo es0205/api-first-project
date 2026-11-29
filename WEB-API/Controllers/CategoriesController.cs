@@ -3,6 +3,7 @@ using Entities;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using Services;
+using Entities.DTOs;
 
 // For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
 
@@ -23,28 +24,28 @@ namespace WEB_API.Controllers
 
         // GET: api/<CategoriesController>
         [HttpGet]
-        public async Task<IEnumerable<Category>> Get()
+        public async Task<IEnumerable<CategoriesDto>> Get()
         {
             return await _categoriesService.GetAllCategories();
         }
 
         // GET api/<CategoriesController>/5
         [HttpGet("{id}")]
-        public async Task<Category> Get(int id)
+        public async Task<CategoriesDto> Get(int id)
         {
             return await _categoriesService.GetCategory(id);
         }
 
         // POST api/<CategoriesController>
         [HttpPost]
-        public async Task Post([FromBody] Category category)
+        public async Task Post([FromBody] CategoriesDto category)
         {
             await _categoriesService.AddCategory(category);
         }
 
         // PUT api/<CategoriesController>/5
         [HttpPut("{id}")]
-        public async Task Put(int id, [FromBody] Category category)
+        public async Task Put(int id, [FromBody] CategoriesDto category)
         {
             await _categoriesService.UpdateCategory(id, category);
         }

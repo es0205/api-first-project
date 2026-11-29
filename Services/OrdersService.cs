@@ -5,6 +5,8 @@ using System.Text;
 using System.Threading.Tasks;
 using Repositories;
 using Entities;
+using Entities.DTOs;
+
 using Microsoft.EntityFrameworkCore;
 namespace Services
 {
@@ -17,20 +19,20 @@ namespace Services
             _ordersRepository = ordersRepository;
         }
 
-        public async Task AddOrder(Order order)
+        public async Task AddOrder(OrdersDto order)
         {
             await _ordersRepository.AddOrder(order);
         }
 
-        public async Task<IEnumerable<Order>> GetAllOrders()
+        public async Task<IEnumerable<OrdersDto>> GetAllOrders()
         {
             return await _ordersRepository.GetAllOrders();
         }
-        public async Task<Order> GetOrder(int id)
+        public async Task<OrdersDto> GetOrder(int id)
         {
             return await _ordersRepository.GetOrder(id);
         }
-        public async Task UpdateOrder(int id, Order updateOrderDetails)
+        public async Task UpdateOrder(int id, OrdersDto updateOrderDetails)
         {
             await _ordersRepository.UpdateOrder(id, updateOrderDetails);
         }

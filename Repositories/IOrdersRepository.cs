@@ -1,12 +1,12 @@
-﻿using Entities;
+﻿using Entities.DTOs;
 
 namespace Repositories
 {
     public interface IOrdersRepository
     {
-        Task AddOrder(Order order);
-        Task<IEnumerable<Order>> GetAllOrders();
-        Task<Order> GetOrder(int id);
-        Task UpdateOrder(int id, Order updateOrderDetails);
+        Task AddOrder(OrdersDto order);
+        Task<IEnumerable<OrdersDto>> GetAllOrders();
+        Task<OrdersDto> GetOrder(int id);
+        Task UpdateOrder(int id, OrdersDto updateOrderDetails);
     }
 }

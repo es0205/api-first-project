@@ -1,4 +1,6 @@
-﻿using Entities;
+﻿using AutoMapper;
+using Entities.DTOs;
+using Entities;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -11,34 +13,40 @@ namespace Repositories
     public class OrdersRepository : IOrdersRepository
     {
         private readonly ManagementDbContext _mdc;
-        public OrdersRepository(ManagementDbContext mdc)
+
+        private readonly IMapper _mapper;
+        public OrdersRepository(ManagementDbContext mdc,IMapper mapper)
         {
             _mdc = mdc;
+            _mapper = mapper;
         }
-        public async Task AddOrder(Order order)
+        public async Task AddOrder(OrdersDto order)
         {
-            await _mdc.Orders.AddAsync(order);
+            var orderEntity = _mapper.Map<OrdersDto, Order>(order);
+            await _mdc.Orders.AddAsync(orderEntity);
             await _mdc.SaveChangesAsync();
         }
 
-        public async Task<Order> GetOrder(int id)
+        public async Task<OrdersDto> GetOrder(int id)
         {
 
             var order = await _mdc.Orders.FirstOrDefaultAsync(c => c.Id == id);
-            return order;
+            return _mapper.Map<Order, OrdersDto>(order);
         }
-        public async Task<IEnumerable<Order>> GetAllOrders()
+        public async Task<IEnumerable<OrdersDto>> GetAllOrders()
         {
-            return await _mdc.Orders.ToListAsync();
+            var orders = await _mdc.Orders.ToListAsync();
+            return _mapper.Map<IEnumerable<Order>, IEnumerable<OrdersDto>>(orders);
         }
-        public async Task UpdateOrder(int id, Order updateOrderDetails)
+        public async Task UpdateOrder(int id, OrdersDto updateOrderDetails)
         {
+            var enOrder=_mapper.Map<OrdersDto, Order>(updateOrderDetails);
             var order = await _mdc.Orders.FirstOrDefaultAsync(c => c.Id == id);
             if (order != null)
             {
-                order.UserId = updateOrderDetails.UserId;
-                order.TotalSum = updateOrderDetails.TotalSum;
-                order.Date = updateOrderDetails.Date;
+                order.UserId = enOrder.UserId;
+                order.TotalSum = enOrder.TotalSum;
+                order.Date = enOrder.Date;
                 await _mdc.SaveChangesAsync();
             }
         }

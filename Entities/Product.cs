@@ -18,9 +18,7 @@ namespace Entities
         public string? Description { get; set; }
 
         public string? ImageName { get; set; }
-        [JsonIgnore]
         public virtual Category? Category { get; set; }
-        [JsonIgnore]
         public virtual ICollection<OrderItem> OrderItems { get; set; } = new List<OrderItem>();
     }
 

@@ -1,11 +1,11 @@
-﻿using Entities;
+﻿using Entities.DTOs;
 namespace Repositories
 {
     public interface IProductRepository
     {
-        Task AddProduct(Product product);
-        Task<Product> GetProduct(int id);
-        Task<List<Product>> GetAllProducts(int position, int skip, string? desc, int?[] categoryIds, int minPrice, int maxPrice);
-        Task UpdateProduct(int id, Product updateProductDetails);
+        Task AddProduct(ProductsDto product);
+        Task<ProductsDto> GetProduct(int id);
+        Task<List<ProductsDto>> GetAllProducts(int position, int skip, string? desc, int?[] categoryIds, int minPrice, int maxPrice);
+        Task UpdateProduct(int id, ProductsDto updateProductDetails);
     }
 }

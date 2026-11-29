@@ -3,8 +3,28 @@
   "WorkspaceRootPath": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\iordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\iordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\ordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\ordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\iordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\iordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,16 +43,92 @@
       "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\icategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\icategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\dtos\\productsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\dtos\\productsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\dtos\\ordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\dtos\\ordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\dtos\\orderitemsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\dtos\\orderitemsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\dtos\\categoriesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\dtos\\categoriesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\web-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\web-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -51,80 +147,12 @@
       "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\web-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\web-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\managementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\managementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\web-api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{867D53CF-42F9-95EB-E948-DA8F8A0599B2}|WEB-API\\WEB-API.csproj|solutionrelative:web-api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\iordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\iordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\ordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\ordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\iordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\iordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\userlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\userlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81DAB656-8AF6-4BAA-832C-2376E0F4351F}|Entities\\Entities.csproj|solutionrelative:entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|solutionrelative:services\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\repositories\\icategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{588302BB-0A09-4251-92A2-4CD51D556AB9}|Repositories\\Repositories.csproj|solutionrelative:repositories\\icategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5CD95B0E-5247-482A-8FA7-6E1388638303}|services\\services.csproj|e:\\\u05E9\u05E0\u05D4 \u05D1\\api\\webapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -166,17 +194,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "ProductController.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\ProductController.cs",
               "RelativeDocumentMoniker": "WEB-API\\Controllers\\ProductController.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\ProductController.cs*",
-              "RelativeToolTip": "WEB-API\\Controllers\\ProductController.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WEB-API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T19:20:10.672Z",
               "IsPinned": true,
@@ -184,13 +212,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 31,
               "Title": "UserController.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "WEB-API\\Controllers\\UserController.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\UserController.cs*",
-              "RelativeToolTip": "WEB-API\\Controllers\\UserController.cs*",
-              "ViewState": "AgIAACMAAAAAAAAAAAAgwD4AAAANAAAAAAAAAA==",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WEB-API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAUwDkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-03T16:25:55.331Z",
               "IsPinned": true,
@@ -198,13 +226,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 30,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\UserRepository.cs",
               "RelativeDocumentMoniker": "Repositories\\UserRepository.cs",
               "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\UserRepository.cs",
               "RelativeToolTip": "Repositories\\UserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-03T16:11:33.128Z",
               "IsPinned": true,
@@ -212,13 +240,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "ProductService.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\ProductService.cs",
               "RelativeDocumentMoniker": "Services\\ProductService.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\ProductService.cs*",
-              "RelativeToolTip": "Services\\ProductService.cs*",
-              "ViewState": "AgIAABMAAAAAAAAAAIA3wB0AAAAhAAAAAAAAAA==",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T19:25:41.789Z",
               "IsPinned": true,
@@ -226,27 +254,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "CategoriesService.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\CategoriesService.cs",
-              "RelativeDocumentMoniker": "Services\\CategoriesService.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\CategoriesService.cs",
-              "RelativeToolTip": "Services\\CategoriesService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T16:39:50.033Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 10,
               "Title": "CategoriesRepository.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\CategoriesRepository.cs",
               "RelativeDocumentMoniker": "Repositories\\CategoriesRepository.cs",
               "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\CategoriesRepository.cs",
               "RelativeToolTip": "Repositories\\CategoriesRepository.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAIBJwCkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAIAwwCkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T16:40:14.375Z",
               "IsPinned": true,
@@ -258,42 +272,98 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\ProductRepository.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\ProductRepository.cs*",
-              "RelativeToolTip": "Repositories\\ProductRepository.cs*",
-              "ViewState": "AgIAABgAAAAAAAAAAAAuwCAAAAApAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "IOrdersRepository.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\IOrdersRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IOrdersRepository.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\IOrdersRepository.cs*",
+              "RelativeToolTip": "Repositories\\IOrdersRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T19:27:37.833Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IProductRepository.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\IProductRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\IProductRepository.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\IProductRepository.cs*",
-              "RelativeToolTip": "Repositories\\IProductRepository.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T19:32:29.27Z",
+              "WhenOpened": "2026-11-24T17:07:14.643Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "OrdersService.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\OrdersService.cs",
+              "RelativeDocumentMoniker": "Services\\OrdersService.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\OrdersService.cs*",
+              "RelativeToolTip": "Services\\OrdersService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:59:49.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IOrdersService.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\IOrdersService.cs",
+              "RelativeDocumentMoniker": "Services\\IOrdersService.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\IOrdersService.cs*",
+              "RelativeToolTip": "Services\\IOrdersService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:53:07.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "WEB-API\\Controllers\\OrdersController.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\OrdersController.cs*",
+              "RelativeToolTip": "WEB-API\\Controllers\\OrdersController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:59:14.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdersRepository.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\OrdersRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\OrdersRepository.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\OrdersRepository.cs*",
+              "RelativeToolTip": "Repositories\\OrdersRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:00:12.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "IProductService.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\IProductService.cs",
               "RelativeDocumentMoniker": "Services\\IProductService.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\IProductService.cs*",
-              "RelativeToolTip": "Services\\IProductService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\IProductService.cs",
+              "RelativeToolTip": "Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T19:41:05.787Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ProductRepository.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAlwDYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T19:27:37.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
               "$type": "Bookmark",
@@ -305,24 +375,267 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IProductRepository.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T19:32:29.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICategoriesService.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\ICategoriesService.cs",
+              "RelativeDocumentMoniker": "Services\\ICategoriesService.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\ICategoriesService.cs",
+              "RelativeToolTip": "Services\\ICategoriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:51:24.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriesService.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\CategoriesService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoriesService.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\CategoriesService.cs",
+              "RelativeToolTip": "Services\\CategoriesService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:39:50.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "WEB-API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "WEB-API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:38:39.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICategoriesRepository.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\ICategoriesRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ICategoriesRepository.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\ICategoriesRepository.cs",
+              "RelativeToolTip": "Repositories\\ICategoriesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:43:53.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "services.csproj",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\services\\services.csproj",
+              "RelativeDocumentMoniker": "services\\services.csproj",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\services\\services.csproj",
+              "RelativeToolTip": "services\\services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-03T16:51:38.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Mapper.cs",
+              "RelativeDocumentMoniker": "WEB-API\\Mapper.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Mapper.cs",
+              "RelativeToolTip": "WEB-API\\Mapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:39:47.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "Entities\\DTOs\\UserDto.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "Entities\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:03:26.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductsDto.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\ProductsDto.cs",
+              "RelativeDocumentMoniker": "Entities\\DTOs\\ProductsDto.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\ProductsDto.cs",
+              "RelativeToolTip": "Entities\\DTOs\\ProductsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:07:02.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrdersDto.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\OrdersDto.cs",
+              "RelativeDocumentMoniker": "Entities\\DTOs\\OrdersDto.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\OrdersDto.cs",
+              "RelativeToolTip": "Entities\\DTOs\\OrdersDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:07:47.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderItemsDto.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\OrderItemsDto.cs",
+              "RelativeDocumentMoniker": "Entities\\DTOs\\OrderItemsDto.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\OrderItemsDto.cs",
+              "RelativeToolTip": "Entities\\DTOs\\OrderItemsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:08:39.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoriesDto.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\CategoriesDto.cs",
+              "RelativeDocumentMoniker": "Entities\\DTOs\\CategoriesDto.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\DTOs\\CategoriesDto.cs",
+              "RelativeToolTip": "Entities\\DTOs\\CategoriesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:05:59.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Entities",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Entities.csproj",
+              "RelativeDocumentMoniker": "Entities\\Entities.csproj",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Entities.csproj",
+              "RelativeToolTip": "Entities\\Entities.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-29T17:02:40.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Entities\\User.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\User.cs",
+              "RelativeToolTip": "Entities\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T19:15:05.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Entities\\Product.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Product.cs",
+              "RelativeToolTip": "Entities\\Product.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T19:37:44.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Entities\\OrderItem.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T20:48:12.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "Entities\\Order.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Order.cs",
+              "RelativeToolTip": "Entities\\Order.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T20:48:20.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Entities\\Category.cs",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Category.cs",
+              "RelativeToolTip": "Entities\\Category.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T19:37:53.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Program.cs",
               "RelativeDocumentMoniker": "WEB-API\\Program.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Program.cs*",
-              "RelativeToolTip": "WEB-API\\Program.cs*",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAAmAAAAAAAAAA==",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Program.cs",
+              "RelativeToolTip": "WEB-API\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T19:00:08.343Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "WEB-API.csproj",
+              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\WEB-API.csproj",
+              "RelativeDocumentMoniker": "WEB-API\\WEB-API.csproj",
+              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\WEB-API.csproj",
+              "RelativeToolTip": "WEB-API\\WEB-API.csproj",
+              "ViewState": "AgIAABcAAACAJJRPrEgewCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-03T16:50:16.062Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 32,
               "Title": "Repositories.csproj",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\Repositories.csproj",
               "RelativeDocumentMoniker": "Repositories\\Repositories.csproj",
@@ -335,7 +648,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 34,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\appsettings.Development.json",
               "RelativeDocumentMoniker": "WEB-API\\appsettings.Development.json",
@@ -348,7 +661,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 33,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\appsettings.json",
               "RelativeDocumentMoniker": "WEB-API\\appsettings.json",
@@ -361,46 +674,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 35,
               "Title": "nlog.config",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\nlog.config",
               "RelativeDocumentMoniker": "WEB-API\\nlog.config",
               "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\nlog.config",
               "RelativeToolTip": "WEB-API\\nlog.config",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAACkAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAABBwCkAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
               "WhenOpened": "2026-11-26T15:18:18.077Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "WEB-API.csproj",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\WEB-API.csproj",
-              "RelativeDocumentMoniker": "WEB-API\\WEB-API.csproj",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\WEB-API.csproj",
-              "RelativeToolTip": "WEB-API\\WEB-API.csproj",
-              "ViewState": "AgIAABYAAACAJJRPrEgewBwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-03T16:50:16.062Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "services.csproj",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\services\\services.csproj",
-              "RelativeDocumentMoniker": "services\\services.csproj",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\services\\services.csproj",
-              "RelativeToolTip": "services\\services.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-03T16:51:38.956Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 36,
               "Title": "ManagementDbContext.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\ManagementDbContext.cs",
               "RelativeDocumentMoniker": "Repositories\\ManagementDbContext.cs",
@@ -413,98 +700,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "OrdersRepository.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\OrdersRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\OrdersRepository.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\OrdersRepository.cs",
-              "RelativeToolTip": "Repositories\\OrdersRepository.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBQAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T17:00:12.051Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "WEB-API\\Controllers\\CategoriesController.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\CategoriesController.cs",
-              "RelativeToolTip": "WEB-API\\Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAkwCkAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T16:38:39.485Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "OrdersController.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\OrdersController.cs",
-              "RelativeDocumentMoniker": "WEB-API\\Controllers\\OrdersController.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\Controllers\\OrdersController.cs",
-              "RelativeToolTip": "WEB-API\\Controllers\\OrdersController.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAkwAcAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T16:59:14.311Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "IOrdersService.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\IOrdersService.cs",
-              "RelativeDocumentMoniker": "Services\\IOrdersService.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\IOrdersService.cs",
-              "RelativeToolTip": "Services\\IOrdersService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T17:53:07.576Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "OrdersService.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\OrdersService.cs",
-              "RelativeDocumentMoniker": "Services\\OrdersService.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\OrdersService.cs",
-              "RelativeToolTip": "Services\\OrdersService.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAA4wCQAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T16:59:49.995Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "IOrdersRepository.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\IOrdersRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\IOrdersRepository.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\IOrdersRepository.cs",
-              "RelativeToolTip": "Repositories\\IOrdersRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T17:07:14.643Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Product.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Product.cs",
-              "RelativeDocumentMoniker": "Entities\\Product.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Product.cs",
-              "RelativeToolTip": "Entities\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAxwBYAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T19:37:44.459Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 37,
               "Title": "UserLog.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\UserLog.cs",
               "RelativeDocumentMoniker": "Entities\\UserLog.cs",
@@ -517,85 +713,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "User.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\User.cs",
-              "RelativeDocumentMoniker": "Entities\\User.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\User.cs",
-              "RelativeToolTip": "Entities\\User.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAxwBEAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T19:15:05.766Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "OrderItem.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\OrderItem.cs",
-              "RelativeDocumentMoniker": "Entities\\OrderItem.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\OrderItem.cs",
-              "RelativeToolTip": "Entities\\OrderItem.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAzwBIAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T20:48:12.76Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Category.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Category.cs",
-              "RelativeDocumentMoniker": "Entities\\Category.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Category.cs",
-              "RelativeToolTip": "Entities\\Category.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAwAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T19:37:53.969Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Order.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Order.cs",
-              "RelativeDocumentMoniker": "Entities\\Order.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Entities\\Order.cs",
-              "RelativeToolTip": "Entities\\Order.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBIAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T20:48:20.616Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "ICategoriesService.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\ICategoriesService.cs",
-              "RelativeDocumentMoniker": "Services\\ICategoriesService.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\ICategoriesService.cs",
-              "RelativeToolTip": "Services\\ICategoriesService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T16:51:24.753Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "ICategoriesRepository.cs",
-              "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\ICategoriesRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\ICategoriesRepository.cs",
-              "ToolTip": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\ICategoriesRepository.cs",
-              "RelativeToolTip": "Repositories\\ICategoriesRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T16:43:53.843Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 38,
               "Title": "UserService.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\UserService.cs",
               "RelativeDocumentMoniker": "Services\\UserService.cs",
@@ -608,7 +726,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 39,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\IUserRepository.cs",
               "RelativeDocumentMoniker": "Repositories\\IUserRepository.cs",
@@ -621,7 +739,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 41,
               "Title": "PasswordsService.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\PasswordsService.cs",
               "RelativeDocumentMoniker": "Services\\PasswordsService.cs",
@@ -634,7 +752,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 40,
               "Title": "IPasswordsService.cs",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Services\\IPasswordsService.cs",
               "RelativeDocumentMoniker": "Services\\IPasswordsService.cs",
@@ -647,7 +765,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 42,
               "Title": "User.txt",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\Repositories\\User.txt",
               "RelativeDocumentMoniker": "Repositories\\User.txt",
@@ -660,7 +778,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 43,
               "Title": "home.html",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\wwwroot\\home.html",
               "RelativeDocumentMoniker": "WEB-API\\wwwroot\\home.html",
@@ -673,7 +791,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 45,
               "Title": "update.js",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\wwwroot\\update.js",
               "RelativeDocumentMoniker": "WEB-API\\wwwroot\\update.js",
@@ -686,7 +804,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 44,
               "Title": "home.js",
               "DocumentMoniker": "E:\\\u05E9\u05E0\u05D4 \u05D1\\API\\WEBAPI\\WEB-API\\wwwroot\\home.js",
               "RelativeDocumentMoniker": "WEB-API\\wwwroot\\home.js",
