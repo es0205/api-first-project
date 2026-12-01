@@ -4,6 +4,7 @@ namespace WEB_API.Controllers
 {
     //fix: A controller class name ends with Controller and is written in PascalCase. The address stays api/passwords (routes ignore case).
     //fix: The file is renamed to PasswordsController.cs, so it matches the class
+    //Why isn't the password service used through its interface here? The controller should take IPasswordsService in its constructor (hw04-password-service-used)
     public class PasswordsController : Controller
     {
         [Route("api/[controller]")]

@@ -13,6 +13,7 @@ namespace WEB_API.Controllers
     {
         // GET: api/<User>
         [HttpGet]
+        //The assignment asks all functions to use async/await: return Task<IActionResult> and await the repository
         public IEnumerable<string> Get()
         {
             return new string[] { "value1", "value2" };
@@ -20,6 +21,7 @@ namespace WEB_API.Controllers
 
         // GET api/<User>/5
         [HttpGet("{id}")]
+        //Why isn't it implemented? It should read the file and return the user with this id (or NotFound / NoContent)
         public ActionResult<Users> Get(int id)
         {
             using (StreamReader reader = System.IO.File.OpenText(FilePath))
@@ -36,9 +38,12 @@ namespace WEB_API.Controllers
             return NoContent();
         }
         //fix: The path never changes, so it can be readonly
+        //The assignment asks for no trace of the old data file in the code: the repository reads and writes through the DbContext
         static readonly string FilePath = "User.txt";
         // POST api/<User>
+        //Why does the code read and write the file here? The assignment asks to store the users in the database through the repository (hw05-no-file-access)
         [HttpPost]
+        //Why does POST fail with a validation error on Orders? The user has no Orders when registering: check the model and the request body
         public ActionResult<Users> Post([FromBody] Users user)
         {
             int numberOfUsers = System.IO.File.ReadLines(FilePath).Count();
@@ -50,6 +55,7 @@ namespace WEB_API.Controllers
         }
 
         //The assignment asks a wrong login to return NoContent() (204)
+        //Why does the route /Login give 404 here? Check the route the client calls and the route declared on this method
         [HttpPost("Login")]
 
         public ActionResult<UserLog> PostLog([FromBody] UserLog loginUser)
@@ -64,6 +70,7 @@ namespace WEB_API.Controllers
                     if (user.userName == loginUser.userName && user.password == loginUser.password)
                         //This returns what the client sent. Read the line as Users and return the user from the file,
                         //so the client gets all the details (with the id)
+                        //Why does this return what the client sent? Read the line as Users and return the user from the file, so the client gets the id
                         return Ok(loginUser);
                 }
             }
@@ -74,6 +81,7 @@ namespace WEB_API.Controllers
         // PUT api/<User>/5
         [HttpPut("{id}")]
         //The assignment asks PUT to return Ok(): change void to IActionResult and return Ok() at the end
+        //Why isn't PUT async and returning Task? The assignment asks all functions to use async/await
         public void Put(int id, [FromBody] Users userToUpdate)
         {
             string textToReplace = string.Empty;
