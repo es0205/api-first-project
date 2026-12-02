@@ -3,9 +3,8 @@ using Entities;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using Services;
-using Entities.DTOs;
+using DTOs;
 
-// For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
 
 namespace WEB_API.Controllers
 {

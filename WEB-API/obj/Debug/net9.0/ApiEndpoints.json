@@ -9,7 +9,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[Entities.DTOs.CategoriesDto, Entities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[DTOs.CategoriesDto, DTOs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -29,7 +29,7 @@
     "Parameters": [
       {
         "Name": "category",
-        "Type": "Entities.DTOs.CategoriesDto",
+        "Type": "DTOs.CategoriesDto",
         "IsRequired": true
       }
     ],
@@ -57,7 +57,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "Entities.DTOs.CategoriesDto",
+        "Type": "DTOs.CategoriesDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -82,7 +82,7 @@
       },
       {
         "Name": "category",
-        "Type": "Entities.DTOs.CategoriesDto",
+        "Type": "DTOs.CategoriesDto",
         "IsRequired": true
       }
     ],
@@ -117,6 +117,123 @@
     ]
   },
   {
+    "ContainingType": "WEB_API.Controllers.OrderItemsController",
+    "Method": "Get",
+    "RelativePath": "api/OrderItems",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[DTOs.OrderItemsDto, DTOs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WEB_API.Controllers.OrderItemsController",
+    "Method": "Post",
+    "RelativePath": "api/OrderItems",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderItem",
+        "Type": "DTOs.OrderItemsDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WEB_API.Controllers.OrderItemsController",
+    "Method": "Get",
+    "RelativePath": "api/OrderItems/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DTOs.OrderItemsDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WEB_API.Controllers.OrderItemsController",
+    "Method": "Put",
+    "RelativePath": "api/OrderItems/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "orderItem",
+        "Type": "DTOs.OrderItemsDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WEB_API.Controllers.OrderItemsController",
+    "Method": "Delete",
+    "RelativePath": "api/OrderItems/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "WEB_API.Controllers.OrdersController",
     "Method": "Get",
     "RelativePath": "api/Orders",
@@ -126,7 +243,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[Entities.DTOs.OrdersDto, Entities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[DTOs.OrdersDto, DTOs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -146,13 +263,13 @@
     "Parameters": [
       {
         "Name": "order",
-        "Type": "Entities.DTOs.OrdersDto",
+        "Type": "DTOs.OrdersDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "Entities.DTOs.OrdersDto",
+        "Type": "DTOs.OrdersDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -178,7 +295,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "Entities.DTOs.OrdersDto",
+        "Type": "DTOs.OrdersDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -203,7 +320,7 @@
       },
       {
         "Name": "value",
-        "Type": "Entities.DTOs.OrdersDto",
+        "Type": "DTOs.OrdersDto",
         "IsRequired": true
       }
     ],
@@ -288,7 +405,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[Entities.DTOs.ProductsDto, Entities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[DTOs.ProductsDto, DTOs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -425,7 +542,7 @@
     "Parameters": [
       {
         "Name": "user",
-        "Type": "Entities.User",
+        "Type": "DTOs.UserRequestDto",
         "IsRequired": true
       }
     ],
@@ -482,7 +599,7 @@
       },
       {
         "Name": "userToUpdate",
-        "Type": "Entities.User",
+        "Type": "DTOs.UserRequestDto",
         "IsRequired": true
       }
     ],

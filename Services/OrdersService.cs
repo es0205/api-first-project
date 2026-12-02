@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Repositories;
 using Entities;
-using Entities.DTOs;
+using DTOs;
 
 using Microsoft.EntityFrameworkCore;
 namespace Services

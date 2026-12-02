@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.Mvc;
 using Services;
 using System.Text.Json;
 using Zxcvbn;
+using DTOs;
 
 
 
@@ -37,7 +38,7 @@ namespace WEB_API.Controllers
             return "something";
         }
         [HttpPost]
-        public async Task<ActionResult<User>> Post([FromBody] User user)
+        public async Task<ActionResult<User>> Post([FromBody] UserRequestDto user)
         {
             var result = ps.EvaluatePassword(user.Password);
 
@@ -68,7 +69,7 @@ namespace WEB_API.Controllers
 
         // PUT api/<User>/5
         [HttpPut("{id}")]
-        public async Task<IActionResult> Put(int id, [FromBody] User userToUpdate)
+        public async Task<IActionResult> Put(int id, [FromBody] UserRequestDto userToUpdate)
         {
             var result = ps.EvaluatePassword(userToUpdate.Password);
 

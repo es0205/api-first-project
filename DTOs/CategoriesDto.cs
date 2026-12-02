@@ -4,11 +4,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Entities.DTOs
+namespace DTOs
 {
-    public record CategoriesDto(
-        int Id,
-        string Name
-    );
+    public record CategoriesDto(int Id , string Name);
 
 }

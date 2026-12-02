@@ -1,6 +1,6 @@
 ﻿using AutoMapper;
+using DTOs;
 using Entities;
-using Entities.DTOs;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -27,17 +27,17 @@ namespace Repositories
             await _mdc.SaveChangesAsync();
         }
 
-        public async Task<Entities.DTOs.CategoriesDto> GetCategory(int id)
+        public async Task<CategoriesDto> GetCategory(int id)
         {
 
             var category = await _mdc.Categories.FirstOrDefaultAsync(c => c.Id == id);
-            var categoryDto = _mapper.Map<Category,Entities.DTOs.CategoriesDto>(category);
+            var categoryDto = _mapper.Map<Category,CategoriesDto>(category);
             return categoryDto;
         }
-        public async Task<IEnumerable<Entities.DTOs.CategoriesDto>> GetAllCategories()
+        public async Task<IEnumerable<CategoriesDto>> GetAllCategories()
         {
             var categories = await _mdc.Categories.ToListAsync();
-            var categoriesDto = _mapper.Map<IEnumerable<Category>, IEnumerable<Entities.DTOs.CategoriesDto>>(categories);
+            var categoriesDto = _mapper.Map<IEnumerable<Category>, IEnumerable<CategoriesDto>>(categories);
             return categoriesDto;
         }
         public async Task UpdateCategory(int id, CategoriesDto updateCategoryDetails)

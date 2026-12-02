@@ -1,5 +1,5 @@
 ﻿using Entities;
-using Entities.DTOs;
+using   DTOs;
 
 namespace Repositories
 {

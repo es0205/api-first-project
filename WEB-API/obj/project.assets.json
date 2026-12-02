@@ -1882,6 +1882,16 @@
           }
         }
       },
+      "DTOs/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/DTOs.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DTOs.dll": {}
+        }
+      },
       "Entities/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
@@ -1902,6 +1912,7 @@
         "framework": ".NETCoreApp,Version=v9.0",
         "dependencies": {
           "AutoMapper.Extensions.Microsoft.DependencyInjection": "12.0.1",
+          "DTOs": "1.0.0",
           "Entities": "1.0.0",
           "Microsoft.EntityFrameworkCore.SqlServer": "9.0.23",
           "zxcvbn-core": "7.0.92"
@@ -5649,6 +5660,11 @@
         "zxcvbn-core.nuspec"
       ]
     },
+    "DTOs/1.0.0": {
+      "type": "project",
+      "path": "../DTOs/DTOs.csproj",
+      "msbuildProject": "../DTOs/DTOs.csproj"
+    },
     "Entities/1.0.0": {
       "type": "project",
       "path": "../Entities/Entities.csproj",
@@ -5668,6 +5684,7 @@
   "projectFileDependencyGroups": {
     "net9.0": [
       "AutoMapper.Extensions.Microsoft.DependencyInjection >= 12.0.1",
+      "DTOs >= 1.0.0",
       "Entities >= 1.0.0",
       "Microsoft.AspNetCore.OpenApi >= 9.0.23",
       "Microsoft.EntityFrameworkCore.Design >= 9.*",
@@ -5711,6 +5728,9 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
+            "E:\\שנה ב\\API\\WEBAPI\\DTOs\\DTOs.csproj": {
+              "projectPath": "E:\\שנה ב\\API\\WEBAPI\\DTOs\\DTOs.csproj"
+            },
             "E:\\שנה ב\\API\\WEBAPI\\Entities\\Entities.csproj": {
               "projectPath": "E:\\שנה ב\\API\\WEBAPI\\Entities\\Entities.csproj"
             },

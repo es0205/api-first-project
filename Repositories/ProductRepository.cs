@@ -1,6 +1,6 @@
 ﻿using AutoMapper;
 using Entities;
-using Entities.DTOs;
+using DTOs;
 
 using Microsoft.EntityFrameworkCore;
 using System;
