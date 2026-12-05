@@ -17,6 +17,7 @@ namespace WEB_API.Controllers
 
             var result = Core.EvaluatePassword(password);
             int score = result.Score;
+            //The assignment asks the strength parameter to be kept in appsettings and read with IConfiguration, not written as a number in the code
             if (score < 2)
             {
                 return Ok(new
