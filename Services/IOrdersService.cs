@@ -1,4 +1,4 @@
-﻿using Entities.DTOs;
+﻿using DTOs;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 

@@ -1,0 +1,12 @@
+E:\שנה ב\API\WEBAPI\DTOs\bin\Debug\net9.0\DTOs.deps.json
+E:\שנה ב\API\WEBAPI\DTOs\bin\Debug\net9.0\DTOs.dll
+E:\שנה ב\API\WEBAPI\DTOs\bin\Debug\net9.0\DTOs.pdb
+E:\שנה ב\API\WEBAPI\DTOs\obj\Debug\net9.0\DTOs.GeneratedMSBuildEditorConfig.editorconfig
+E:\שנה ב\API\WEBAPI\DTOs\obj\Debug\net9.0\DTOs.AssemblyInfoInputs.cache
+E:\שנה ב\API\WEBAPI\DTOs\obj\Debug\net9.0\DTOs.AssemblyInfo.cs
+E:\שנה ב\API\WEBAPI\DTOs\obj\Debug\net9.0\DTOs.csproj.CoreCompileInputs.cache
+E:\שנה ב\API\WEBAPI\DTOs\obj\Debug\net9.0\DTOs.sourcelink.json
+E:\שנה ב\API\WEBAPI\DTOs\obj\Debug\net9.0\DTOs.dll
+E:\שנה ב\API\WEBAPI\DTOs\obj\Debug\net9.0\refint\DTOs.dll
+E:\שנה ב\API\WEBAPI\DTOs\obj\Debug\net9.0\DTOs.pdb
+E:\שנה ב\API\WEBAPI\DTOs\obj\Debug\net9.0\ref\DTOs.dll

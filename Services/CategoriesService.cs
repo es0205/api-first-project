@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 using Entities;
 using Microsoft.EntityFrameworkCore;
 using AutoMapper;
-using Entities.DTOs;
+using DTOs;
 namespace Services
 {
     public class CategoriesService : ICategoriesService

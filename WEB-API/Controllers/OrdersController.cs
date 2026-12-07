@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Services;
 using Entities;
-using Entities.DTOs;
+using DTOs;
 
 using System.Threading.Tasks;
 using System.Collections.Generic;  

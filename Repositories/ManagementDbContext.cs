@@ -59,7 +59,7 @@ namespace Repositories
                 entity.Property(e => e.Id).HasColumnName("id");
                 entity.Property(e => e.OrderId).HasColumnName("order_id");
                 entity.Property(e => e.ProductId).HasColumnName("product_id");
-                entity.Property(e => e.Quentity).HasColumnName("quentity");
+                entity.Property(e => e.Quantity).HasColumnName("quantity");
 
                 entity.HasOne(d => d.Order).WithMany(p => p.OrderItems)
                     .HasForeignKey(d => d.OrderId)

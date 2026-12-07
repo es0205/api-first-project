@@ -4,15 +4,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Entities.DTOs
+namespace DTOs
 {
     public record ProductsDto(
         int Id,
-        string Name,
+        string ProductName,
         string Description,
         decimal Price,
-        int CategoryId,
-        string CategoryName
+        int CategoryId
     );
 
 }

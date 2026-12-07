@@ -1,5 +1,5 @@
 ﻿using AutoMapper;
-using Entities.DTOs;
+using DTOs;
 using Entities;
 using Microsoft.EntityFrameworkCore;
 using System;
@@ -31,11 +31,16 @@ namespace Repositories
         {
 
             var order = await _mdc.Orders.FirstOrDefaultAsync(c => c.Id == id);
+            if (order == null)
+                throw new ArgumentNullException(nameof(order));
             return _mapper.Map<Order, OrdersDto>(order);
         }
         public async Task<IEnumerable<OrdersDto>> GetAllOrders()
         {
+           
             var orders = await _mdc.Orders.ToListAsync();
+            if (orders == null)
+                throw new ArgumentNullException(nameof(orders));
             return _mapper.Map<IEnumerable<Order>, IEnumerable<OrdersDto>>(orders);
         }
         public async Task UpdateOrder(int id, OrdersDto updateOrderDetails)

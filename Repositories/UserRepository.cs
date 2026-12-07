@@ -1,39 +1,46 @@
 ﻿using Entities;
+using DTOs;
 using System.Text.Json;
 using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
+using AutoMapper;
 namespace Repositories
 {
     public class UserRepository : IUserRepository
     {
         private readonly ManagementDbContext _mdc;
 
-        public UserRepository(ManagementDbContext mdc)
+        private readonly IMapper _mapper;
+        public UserRepository(ManagementDbContext mdc,IMapper mapper)
         {
             _mdc = mdc;
+            _mapper = mapper;
         }
-        public async Task AddUser(User user)
+        public async Task AddUser(UserRequestDto user)         
         {
-           await _mdc.Users.AddAsync(user); 
-             await _mdc.SaveChangesAsync();
+            var userExists =_mapper.Map<UserRequestDto, User>(user);
+            await _mdc.Users.AddAsync(userExists);
+            await _mdc.SaveChangesAsync();
         }
 
-        public async Task<User> GetUser(UserLog logInUser)
+        public async Task<UserResponseDto> GetUser(UserLog logInUser)
         {
             
             var user = await _mdc.Users.FirstOrDefaultAsync(u => u.UserName == logInUser.userName && u.Password == logInUser.password);
-            return user;
+            var userDetails = _mapper.Map<User, UserResponseDto>(user);
+            return userDetails;
         }
 
-        public async Task UpdateUser(int id, User updateUserDetails)
+        public async Task UpdateUser(int id, UserRequestDto updateUserDetails)
         {
+            var userExists =_mapper.Map<UserRequestDto, User>(updateUserDetails);
             var user = await _mdc.Users.FirstOrDefaultAsync(u => u.Id == id);
             if (user != null)
             {
-                user.UserName = updateUserDetails.UserName;
-                user.Password = updateUserDetails.Password;
-                user.FirstName = updateUserDetails.FirstName;
-                user.LastName = updateUserDetails.LastName;
+                user.UserName = userExists.UserName;
+                user.Password = userExists.Password;
+                user.FirstName = userExists.FirstName;
+                user.LastName = userExists.LastName;
                 await _mdc.SaveChangesAsync();
             }
         }

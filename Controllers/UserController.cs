@@ -22,6 +22,8 @@ namespace WEB_API.Controllers
         // GET api/<User>/5
         [HttpGet("{id}")]
         //Why isn't it implemented? It should read the file and return the user with this id (or NotFound / NoContent)
+        //The assignment asks all functions to use async/await: return Task<ActionResult<...>>
+        //The assignment asks for no file access in the code: the data is in the database now, read it through a repository with the DbContext
         public ActionResult<Users> Get(int id)
         {
             using (StreamReader reader = System.IO.File.OpenText(FilePath))
@@ -39,6 +41,7 @@ namespace WEB_API.Controllers
         }
         //fix: The path never changes, so it can be readonly
         //The assignment asks for no trace of the old data file in the code: the repository reads and writes through the DbContext
+        //The assignment asks for no trace of the old data file in the code: the data is read and saved through the DbContext
         static readonly string FilePath = "User.txt";
         // POST api/<User>
         //Why does the code read and write the file here? The assignment asks to store the users in the database through the repository (hw05-no-file-access)
@@ -46,6 +49,7 @@ namespace WEB_API.Controllers
         //Why does POST fail with a validation error on Orders? The user has no Orders when registering: check the model and the request body
         public ActionResult<Users> Post([FromBody] Users user)
         {
+            //The assignment asks for no file access in the code: save the user through the DbContext, and make this method async
             int numberOfUsers = System.IO.File.ReadLines(FilePath).Count();
             user.id = numberOfUsers + 1;
             string userJson = JsonSerializer.Serialize(user);
@@ -82,6 +86,7 @@ namespace WEB_API.Controllers
         [HttpPut("{id}")]
         //The assignment asks PUT to return Ok(): change void to IActionResult and return Ok() at the end
         //Why isn't PUT async and returning Task? The assignment asks all functions to use async/await
+        //The assignment asks all functions to use async/await: return Task<IActionResult>
         public void Put(int id, [FromBody] Users userToUpdate)
         {
             string textToReplace = string.Empty;

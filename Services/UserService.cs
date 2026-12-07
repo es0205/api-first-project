@@ -1,4 +1,5 @@
 ﻿using Entities;
+using DTOs;
 using Repositories;
 using System;
 using System.Collections.Generic;
@@ -17,18 +18,18 @@ namespace Services
             }
 
 
-            public async Task AddUser(User user)
+            public async Task AddUser(UserRequestDto user)
             {
                  await _userRepository.AddUser(user);
             }
 
-            public async Task<User> GetUser(UserLog logInUser)
+            public async Task<UserResponseDto> GetUser(UserLog logInUser)
             {
 
                 return await _userRepository.GetUser(logInUser);
             }
 
-            public async Task UpdateUser(int id, User updateUserDetails)
+            public async Task UpdateUser(int id, UserRequestDto updateUserDetails)
             {
                 await _userRepository.UpdateUser(id, updateUserDetails);
             }

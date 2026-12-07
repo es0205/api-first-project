@@ -1,5 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using Entities.DTOs;
+using DTOs;
 using Services;
 namespace WEB_API.Controllers
 {

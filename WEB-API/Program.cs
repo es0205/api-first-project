@@ -16,14 +16,16 @@ builder.Services.AddScoped<ICategoriesRepository, CategoriesRepository>();
 builder.Services.AddScoped<ICategoriesService, CategoriesService>();
 builder.Services.AddScoped<IOrdersService, OrdersService>();
 builder.Services.AddScoped<IOrdersRepository, OrdersRepository>();
+builder.Services.AddScoped<IOrderItemsRepository, OrderItemsRepository>();
+builder.Services.AddScoped<IOrderItemsService, OrderItemsService>();
+
 builder.Services.AddDbContext<ManagementDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("home")),
     ServiceLifetime.Transient);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Host.UseNLog();
-builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
-var app = builder.Build();
+builder.Services.AddAutoMapper(typeof(WEB_API.Mapper).Assembly); var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
