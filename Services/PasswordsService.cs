@@ -11,10 +11,12 @@ namespace Services
     {
         public bool IsValid { get; set; }
         public int Score { get; set; }
-        public string Message { get; set; }
+        public string Message { get; set; } = string.Empty;
     }
     public class PasswordsService : IPasswordsService
     {
+        private const int MinimumValidScore = 3;
+
         public PasswordResult EvaluatePassword(string password)
         {
             if (string.IsNullOrEmpty(password))
@@ -30,8 +32,7 @@ namespace Services
             var result = Core.EvaluatePassword(password);
             int score = result.Score;
 
-            //The assignment asks a weak password to get 400 (score below 3). Is 2 the right limit here? Should it be 3?
-            if (score < 2)
+            if (score < MinimumValidScore)
             {
                 return new PasswordResult
                 {

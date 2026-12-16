@@ -1,7 +1,7 @@
-﻿const obj = JSON.parse(sessionStorage.getItem("currentUser"))
+const obj = JSON.parse(sessionStorage.getItem("currentUser"))
 
 document.querySelector(".userName").value = obj.userName
-document.querySelector(".pass").value=    obj.password
+document.querySelector(".pass").value = ""
 document.querySelector(".finame").value = obj.firstName
 document.querySelector(".laname").value = obj.lastName
 const Update = async () => {
@@ -12,7 +12,7 @@ const Update = async () => {
         lastName: document.querySelector(".laname").value,
     }
     const userId = obj.id;
-    const responsePut = await fetch(`api/User/${userId}`, {
+    const responsePut = await fetch(`api/users/${userId}`, {
         method: 'PUT',
         headers: {
             'Content-Type': 'application/json'
@@ -22,9 +22,13 @@ const Update = async () => {
     if (responsePut.status == 400) {
         alert("סיסמה חלשה מידי אנא בחר אחת חזקה יותר")
     }
+    else if (responsePut.status == 409) {
+        alert("שם המשתמש כבר תפוס, אנא בחר שם אחר")
+    }
     else
     if (responsePut.ok) {
-        sessionStorage.setItem("currentUser", JSON.stringify(userToUpdate));
+        const { password, ...userDetails } = userToUpdate;
+        sessionStorage.setItem("currentUser", JSON.stringify({ id: userId, ...userDetails }));
         alert("The user has updated");
     }
     else

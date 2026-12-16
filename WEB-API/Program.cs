@@ -18,6 +18,8 @@ builder.Services.AddScoped<IOrdersService, OrdersService>();
 builder.Services.AddScoped<IOrdersRepository, OrdersRepository>();
 builder.Services.AddScoped<IOrderItemsRepository, OrderItemsRepository>();
 builder.Services.AddScoped<IOrderItemsService, OrderItemsService>();
+builder.Services.AddTransient<IOrderTotalCalculator, OrderTotalCalculator>();
+builder.Services.AddSingleton(TimeProvider.System);
 
 builder.Services.AddDbContext<ManagementDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("home")),

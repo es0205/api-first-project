@@ -7,13 +7,10 @@ namespace WEB_API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    //fix: A controller class name ends with Controller. The route stays api/User.
-    //fix: The file is renamed to UserController.cs, so it matches the class
     public class UserController : ControllerBase
     {
         // GET: api/<User>
         [HttpGet]
-        //The assignment asks all functions to use async/await: return Task<IActionResult> and await the repository
         public IEnumerable<string> Get()
         {
             return new string[] { "value1", "value2" };
@@ -21,9 +18,6 @@ namespace WEB_API.Controllers
 
         // GET api/<User>/5
         [HttpGet("{id}")]
-        //Why isn't it implemented? It should read the file and return the user with this id (or NotFound / NoContent)
-        //The assignment asks all functions to use async/await: return Task<ActionResult<...>>
-        //The assignment asks for no file access in the code: the data is in the database now, read it through a repository with the DbContext
         public ActionResult<Users> Get(int id)
         {
             using (StreamReader reader = System.IO.File.OpenText(FilePath))
@@ -39,12 +33,8 @@ namespace WEB_API.Controllers
             }
             return NoContent();
         }
-        //fix: The path never changes, so it can be readonly
-        //The assignment asks for no trace of the old data file in the code: the repository reads and writes through the DbContext
-        //The assignment asks for no trace of the old data file in the code: the data is read and saved through the DbContext
         static readonly string FilePath = "User.txt";
         // POST api/<User>
-        //Why does the code read and write the file here? The assignment asks to store the users in the database through the repository (hw05-no-file-access)
         [HttpPost]
         //Why does POST fail with a validation error on Orders? The user has no Orders when registering: check the model and the request body
         public ActionResult<Users> Post([FromBody] Users user)

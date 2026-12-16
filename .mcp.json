@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "dab": {
+      "type": "stdio",
+      "command": "dab",
+      "args": [
+        "start",
+        "--mcp-stdio",
+        "role:anonymous",
+        "--config",
+        "e:/שנה ב/API/WEBAPI/dab-config.json",
+        "--LogLevel",
+        "error"
+      ]
+    }
+  }
+}
