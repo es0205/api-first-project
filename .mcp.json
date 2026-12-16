@@ -2,13 +2,15 @@
   "mcpServers": {
     "dab": {
       "type": "stdio",
-      "command": "dab",
+      "command": "cmd",
       "args": [
+        "/c",
+        "dab",
         "start",
         "--mcp-stdio",
         "role:anonymous",
         "--config",
-        "e:/שנה ב/API/WEBAPI/dab-config.json",
+        "e:/שנה ב/API/WEBAPI/.claude/mcps/dab-config.json",
         "--LogLevel",
         "error"
       ]

@@ -6,43 +6,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A course homework project: an ASP.NET Core Web API (.NET 9) for a small jewelry shop (users, products, categories, orders, order items), backed by SQL Server via EF Core, with a static HTML/JS front end. Work is submitted per assignment ("HW3", "HW4", "HW6"...) and reviewed via pull requests; reviewers leave English `//` comments in the code with questions about assignment requirements. Read those comments before changing the code they sit on.
 
-## Rule: clean code
+## Rules, skills and MCP servers (under `.claude/`)
 
-Always follow clean code best practices when writing or changing code here:
-
-- Use names that say what something is or does. No abbreviations like `ps` or `_mdc` in new code, and no misleading names like `userExists` for a mapped entity.
-- Keep each method short and doing one thing, at one level of abstraction.
-- Keep to the layer boundaries described below. Controllers handle HTTP, services hold business rules, repositories handle data access. Depend on interfaces and get them through DI, never with `new`.
-- Don't duplicate logic. Pull shared code into one place.
-- Handle errors explicitly and consistently. Don't throw where the caller expects `null`, and return the right HTTP status.
-- Don't leave dead code, unused `using`s, commented-out code or empty stub actions in code you touch.
-- Write comments only for *why*, not for *what*. Keep the reviewers' comments until their question is answered.
-- Use async all the way down and keep formatting consistent.
-
-Apply this to the code you write or modify. Don't refactor unrelated code unless asked, because each homework change is reviewed as a PR.
-
-## Rule: REST API principles
-
-Always follow REST principles when writing or changing endpoints:
-
-- URLs name resources with plural nouns (`api/orders/5`, `api/orders/5/items`), never verbs. The HTTP method states the action.
-- Use the right method for each action. `GET` reads and has no side effects. `POST` creates. `PUT` replaces. `PATCH` partially updates. `DELETE` removes. `GET`, `PUT` and `DELETE` must be idempotent.
-- Return the right status code:
-  - `200 OK` with a body.
-  - `201 Created` with a `Location` header, via `CreatedAtAction`.
-  - `204 No Content` for a successful `PUT` or `DELETE` with no body.
-  - `400 Bad Request` for invalid input.
-  - `401` or `403` for authentication or permission failures.
-  - `404 Not Found` for a missing resource.
-  - `409 Conflict` for duplicates.
-  - `500` only for unexpected errors.
-- Return `ActionResult<T>` or `IActionResult`, never raw strings or `void`. Don't return 200 with an error inside the body.
-- Requests and responses use DTOs, never EF entities. Never return sensitive fields such as passwords.
-- The API is stateless: each request carries everything it needs.
-- Keep the API consistent: the same naming, casing, error response shape and route style across controllers. For an id in the route, use `{id}`, and in a `PUT` the route id is the one that counts.
-- Avoid action-style endpoints. If one is truly needed (for example login), make it a `POST` on a clearly named sub-resource.
-
-Like the clean code rule, apply this to endpoints you add or modify. Point out existing violations instead of rewriting them unasked.
+- `.claude/rules/clean-code.md` and `.claude/rules/rest-api.md` are always-on rules. Follow them for all code and endpoints you write or change.
+- `.claude/skills/new-endpoint/` is the skill for adding endpoints.
+- `.claude/mcps/dab-config.json` is the Data API builder config. `.mcp.json` must stay in the repo root, because Claude Code only looks for it there.
 
 ## Commands
 
@@ -98,6 +66,9 @@ Things that are not obvious from any single file:
 - `products.price` is `decimal(18, 0)`, so prices are whole numbers in the database.
 - Password strength uses `zxcvbn-core` in `PasswordsService` (a score below 3 is weak). `UsersService` enforces it, and `PasswordsController` exposes the check to the front end (`api/passwords`). `UsersService` returns a `UserOperationResult` status, and `UsersController` maps it to an HTTP code.
 - Logging is NLog (`builder.Host.UseNLog()`), configured in `WEB-API/nlog.config`: JSON files under `c:\temp\` and an email target for errors. The SMTP password comes from the `NLOG_SMTP_PASSWORD` environment variable. Never put it back in the file.
-- `dab-config.json` + `.mcp.json` configure the Data API builder MCP server (`dab`). It's read-only for every table and hides `Users.password`.
+- `.claude/mcps/dab-config.json` + `.mcp.json` configure the Data API builder MCP server (`dab`, DAB 2.1.7, which needs the .NET 10 SDK).
+  - It's read-only: the anonymous role can only read, `Users.password` is hidden, and only the `describe_entities`, `read_records` and `aggregate_records` tools are enabled.
+  - Keep it that way. The real `management` DB must never be written to by Claude. Use GET-only smoke tests; anything that writes goes to the LocalDB test database.
+  - DAB 2.x installs as `dab.cmd`, so `.mcp.json` starts it with `cmd /c dab ...`.
 - Users' passwords are stored and compared in plain text (`UserRepository.GetUserByCredentials`). The password column is nvarchar(50), so hashing requires widening it first.
 - Messages shown to end users (for example in `PasswordsService`) are in Hebrew.
