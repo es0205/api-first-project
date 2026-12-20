@@ -62,7 +62,7 @@ Things that are not obvious from any single file:
   - Every change to an order's items recalculates that order's total.
   - Order DTOs are split into `OrderRequestDto` / `OrderResponseDto`, and item DTOs into `OrderItemRequestDto` / `OrderItemResponseDto`.
 - **Deleting** a category that still has products, or a product that is in an order, returns 409.
-- `ManagementDbContext` is registered with a **Transient** lifetime.
+- `ManagementDbContext` is registered as **Scoped** (the `AddDbContext` default), so all repositories in one request share one context. Don't make it Transient. Repositories must change only entities they loaded themselves (no `Update(newEntity)`), or two tracked copies of the same row will conflict.
 - `products.price` is `decimal(18, 0)`, so prices are whole numbers in the database.
 - Password strength uses `zxcvbn-core` in `PasswordsService` (a score below 3 is weak). `UsersService` enforces it, and `PasswordsController` exposes the check to the front end (`api/passwords`). `UsersService` returns a `UserOperationResult` status, and `UsersController` maps it to an HTTP code.
 - Logging is NLog (`builder.Host.UseNLog()`), configured in `WEB-API/nlog.config`: JSON files under `c:\temp\` and an email target for errors. The SMTP password comes from the `NLOG_SMTP_PASSWORD` environment variable. Never put it back in the file.
