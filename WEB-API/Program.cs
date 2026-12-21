@@ -47,6 +47,7 @@ app.UseStaticFiles();
 app.UseFileServer();
 app.Map("/api",app2=>
 {
+    app2.UseErrorHandlingMiddleware();
     app2.UseRouting();
     app2.UseMiddleware<Middleware>();
     app2.UseEndpoints(endpoints =>

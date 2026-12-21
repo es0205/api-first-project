@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A course homework project: an ASP.NET Core Web API (.NET 9) for a small jewelry shop (users, products, categories, orders, order items), backed by SQL Server via EF Core, with a static HTML/JS front end. Work is submitted per assignment ("HW3", "HW4", "HW6"...) and reviewed via pull requests; reviewers leave English `//` comments in the code with questions about assignment requirements. Read those comments before changing the code they sit on.
+A course homework project: an ASP.NET Core Web API (.NET 9) for a small jewelry shop (users, products, categories, orders, order items), backed by SQL Server via EF Core, with a static HTML/JS front end. Work is reviewed via pull requests; reviewers leave English `//` comments in the code with questions about assignment requirements. Read those comments before changing the code they sit on.
 
 ## Rules, skills and MCP servers (under `.claude/`)
 
