@@ -11,6 +11,7 @@ namespace WEB_API.Controllers
     {
         // GET: api/<User>
         [HttpGet]
+        //The assignment asks all functions to use async/await: return Task<IEnumerable<string>>
         public IEnumerable<string> Get()
         {
             return new string[] { "value1", "value2" };
@@ -18,8 +19,11 @@ namespace WEB_API.Controllers
 
         // GET api/<User>/5
         [HttpGet("{id}")]
+        //The assignment asks controller actions to use DTOs (for example UserResponseDto), not the model Users
+        //The assignment asks all functions to use async/await: return Task<ActionResult<...>>
         public ActionResult<Users> Get(int id)
         {
+            //The assignment asks for no file access in the code: read the user through the DbContext
             using (StreamReader reader = System.IO.File.OpenText(FilePath))
             {
                 string? currentUserInFile;
@@ -33,6 +37,7 @@ namespace WEB_API.Controllers
             }
             return NoContent();
         }
+        //The assignment asks for no trace of the old data file in the code: the data is saved through the DbContext
         static readonly string FilePath = "User.txt";
         // POST api/<User>
         [HttpPost]
@@ -52,8 +57,11 @@ namespace WEB_API.Controllers
         //Why does the route /Login give 404 here? Check the route the client calls and the route declared on this method
         [HttpPost("Login")]
 
+        //The assignment asks controller actions to use DTOs (for example LoginRequestDto), not the model UserLog
+        //The assignment asks all functions to use async/await: return Task<ActionResult<...>>
         public ActionResult<UserLog> PostLog([FromBody] UserLog loginUser)
         {
+            //The assignment asks for no file access in the code: check the login through the DbContext
             using (StreamReader reader = System.IO.File.OpenText(FilePath))
             {
                 string? currentUserInFile;
@@ -109,6 +117,7 @@ namespace WEB_API.Controllers
 
         // DELETE api/<User>/5
         [HttpDelete("{id}")]
+        //The assignment asks all functions to use async/await: return Task<IActionResult>
         public void Delete(int id)
         {
         }

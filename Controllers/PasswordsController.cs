@@ -9,6 +9,7 @@ namespace WEB_API.Controllers
     {
         [Route("api/[controller]")]
         [HttpPost]
+        //The assignment asks all functions to use async/await: return Task<ActionResult>
         public ActionResult Post([FromBody] string password)
         {
             if (string.IsNullOrEmpty(password))
